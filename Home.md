@@ -1,4 +1,4 @@
-Este proyecto ha sido realizado por Carlos Díez Domínguez (cdiezdo) y Jacobo Osorio Ríos para la Práctica 2 de la asignatura "Tipología y ciclo de vida de los datos" del Máster en Ciencia de Datos de la UOC. A continuación presentamos la estructura del repositorio:
+Este proyecto ha sido realizado por Carlos Díez Domínguez (cdiezdo) y Jacobo Osorio Ríos (josorio1) para la Práctica 2 de la asignatura "Tipología y ciclo de vida de los datos" del Máster en Ciencia de Datos de la UOC. A continuación presentamos la estructura del repositorio:
 
 El dataset está compuesto de dos carpetas:
 
